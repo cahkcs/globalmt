@@ -1,0 +1,74 @@
+{
+  "item": {
+    "id": "979869370560",
+    "restype": "watchface",
+    "name": "全局双指",
+    "description": "全局双指触控：开启后不仅可在内置测试区体验，切换到任意第三方应用或游戏（如摇杆+按键、双指操作类游戏）均可同时双指触发\n全局触控光点：可选开启青色（主指）/ 橙色（副指）悬浮光点，实时直观显示双指落点位置\n后台常驻 & 一键释放：支持开关「后台运行」；关闭后台运行后退出可彻底释放核心内存与定时器，零后台残留、不额外耗电\n防覆掌息屏 + 智能防息屏：双指操作时自动屏蔽误触覆掌息屏，并在操作途中动态保持屏幕常亮，松手后恢复正常息屏省电\n首次使用提示：若界面提示「点我校准」，点击一下左上角标签即可完成方向校准；重启设备后需重新通过表盘一键安装加载\n\n支持机型与固件版本\n小米手环 9：3.1.32、3.1.35----\n小米手环 9 Pro：3.1.190----\n小米手环 10：3.1.28、3.1.33----\n小米手环 10 Pro：3.101.043、4.103.060----\n小米手环 11：4.100.179、4.100.188、4.100.211、4.100.230----\nRedmi Watch 6：3.100.043",
+    "preview": [
+      "media/胶囊屏_主界面.png",
+      "media/胶囊屏_设置弹窗.png",
+      "media/方屏_主界面.png",
+      "media/方屏_设置弹窗.png"
+    ],
+    "icon": "media/gmt_icon_512.webp",
+    "cover": "media/GlobalMT-Cover-3x2.webp",
+    "author": [
+      {
+        "name": "cahkcs",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "爱发电",
+      "url": "https://ifdian.net/item/12955b6803b111f2a5d3525400c8052f",
+      "icon": "facebook-logo"
+    }
+  ],
+  "downloads": {
+    "xmb10nfc": {
+      "version": "0.0.132",
+      "file_name": "downloads/GlobalMT-Band10-v1.0.32.face",
+      "versionCode": 132
+    },
+    "xmb11nfc": {
+      "version": "0.0.132",
+      "file_name": "downloads/GlobalMT-Band11-v1.0.32.face",
+      "versionCode": 132
+    },
+    "xmb11": {
+      "version": "0.0.132",
+      "file_name": "downloads/GlobalMT-Band11-v1.0.32.face",
+      "versionCode": 132
+    },
+    "xmb9": {
+      "version": "0.0.132",
+      "file_name": "downloads/GlobalMT-Band9-v1.0.32.face",
+      "versionCode": 132
+    },
+    "xmb10p": {
+      "version": "0.0.132",
+      "file_name": "downloads/GlobalMT-Band10Pro-v1.0.32.face",
+      "versionCode": 132
+    },
+    "xmb9p": {
+      "version": "0.0.132",
+      "file_name": "downloads/GlobalMT-Band9Pro-v1.0.32.face",
+      "versionCode": 132
+    },
+    "xmrw6": {
+      "version": "0.0.132",
+      "file_name": "downloads/GlobalMT-RedmiWatch6-v1.0.32.face",
+      "versionCode": 132
+    },
+    "xmb10": {
+      "version": "0.0.132",
+      "file_name": "downloads/GlobalMT-Band10-v1.0.32.face",
+      "versionCode": 132
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
