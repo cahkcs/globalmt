@@ -28,44 +28,92 @@
   ],
   "downloads": {
     "xmb10nfc": {
-      "version": "0.0.132",
-      "file_name": "downloads/GlobalMT-Band10-v1.0.32.face",
-      "versionCode": 132
+      "version": "0.0.144",
+      "file_name": "downloads/GlobalMT-Band10-v1.0.44.face",
+      "versionCode": 144,
+      "updatelogs": [
+        {
+          "version": "0.0.144",
+          "content": "新增加强兼快应用和部分其他原生应用"
+        }
+      ]
     },
     "xmb11nfc": {
-      "version": "0.0.132",
-      "file_name": "downloads/GlobalMT-Band11-v1.0.32.face",
-      "versionCode": 132
+      "version": "0.0.144",
+      "file_name": "downloads/GlobalMT-Band11-v1.0.44.face",
+      "versionCode": 144,
+      "updatelogs": [
+        {
+          "version": "0.0.144",
+          "content": "新增加强兼快应用和部分其他原生应用"
+        }
+      ]
     },
     "xmb11": {
-      "version": "0.0.132",
-      "file_name": "downloads/GlobalMT-Band11-v1.0.32.face",
-      "versionCode": 132
+      "version": "0.0.144",
+      "file_name": "downloads/GlobalMT-Band11-v1.0.44.face",
+      "versionCode": 144,
+      "updatelogs": [
+        {
+          "version": "0.0.144",
+          "content": "新增加强兼快应用和部分其他原生应用"
+        }
+      ]
     },
     "xmb9": {
-      "version": "0.0.132",
-      "file_name": "downloads/GlobalMT-Band9-v1.0.32.face",
-      "versionCode": 132
+      "version": "0.0.144",
+      "file_name": "downloads/GlobalMT-Band9-v1.0.44.face",
+      "versionCode": 144,
+      "updatelogs": [
+        {
+          "version": "0.0.144",
+          "content": "新增加强兼快应用和部分其他原生应用"
+        }
+      ]
     },
     "xmb10p": {
-      "version": "0.0.132",
-      "file_name": "downloads/GlobalMT-Band10Pro-v1.0.32.face",
-      "versionCode": 132
+      "version": "0.0.144",
+      "file_name": "downloads/GlobalMT-Band10Pro-v1.0.44.face",
+      "versionCode": 144,
+      "updatelogs": [
+        {
+          "version": "0.0.144",
+          "content": "新增加强兼快应用和部分其他原生应用"
+        }
+      ]
     },
     "xmb9p": {
-      "version": "0.0.132",
-      "file_name": "downloads/GlobalMT-Band9Pro-v1.0.32.face",
-      "versionCode": 132
+      "version": "0.0.144",
+      "file_name": "downloads/GlobalMT-Band9Pro-v1.0.44.face",
+      "versionCode": 144,
+      "updatelogs": [
+        {
+          "version": "0.0.144",
+          "content": "新增加强兼快应用和部分其他原生应用"
+        }
+      ]
     },
     "xmrw6": {
-      "version": "0.0.132",
-      "file_name": "downloads/GlobalMT-RedmiWatch6-v1.0.32.face",
-      "versionCode": 132
+      "version": "0.0.144",
+      "file_name": "downloads/GlobalMT-RedmiWatch6-v1.0.44.face",
+      "versionCode": 144,
+      "updatelogs": [
+        {
+          "version": "0.0.144",
+          "content": "新增加强兼快应用和部分其他原生应用"
+        }
+      ]
     },
     "xmb10": {
-      "version": "0.0.132",
-      "file_name": "downloads/GlobalMT-Band10-v1.0.32.face",
-      "versionCode": 132
+      "version": "0.0.144",
+      "file_name": "downloads/GlobalMT-Band10-v1.0.44.face",
+      "versionCode": 144,
+      "updatelogs": [
+        {
+          "version": "0.0.144",
+          "content": "新增加强兼快应用和部分其他原生应用"
+        }
+      ]
     }
   },
   "ext": {
